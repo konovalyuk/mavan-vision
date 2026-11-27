@@ -1,0 +1,2 @@
+# Optional Face Analysis backend (RetinaFace + ArcFace).
+facexlib==0.3.0

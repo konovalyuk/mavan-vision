@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyCharm
+.idea/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python testing and cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Databases
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+
+# Local data
+/data/local/
+/data/uploads/
+/data/outputs/
+/data/tmp/
+
+# Local samples
+/data/samples/*
+!/data/samples/README.md
+
+# Model weights
+/models/*.pth
+/models/*.pt
+/models/*.onnx
+/models/*.caffemodel
+/models/*.safetensors
+
+# Logs
+logs/
+*.log
+
+# Model caches
+.cache/

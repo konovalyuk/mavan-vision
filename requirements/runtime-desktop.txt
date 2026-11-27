@@ -1,0 +1,12 @@
+# Desktop Computer Vision runtime. Install torch-cu126.txt first.
+numpy>=2.0,<3.0
+Pillow
+opencv-python==5.1.0.95
+rfdetr==1.12.1
+vidgear[core]
+
+# RF-DETR source-stream dependencies, installed explicitly to avoid pulling
+# opencv-python-headless through the rfdetr[stream] extra. Do not install both
+# OpenCV GUI and headless wheels in the same environment.
+mss>=9
+yt-dlp>=2026.7.4
